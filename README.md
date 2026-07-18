@@ -2,7 +2,7 @@
 
 💼 **Administrador de Bases de Datos (DBA)** con experiencia en SQL Server, MySQL y DB2.
 
-📚 Actualmente estoy fortaleciendo mis conocimientos en **Ingeniería de Datos**, Python, ETL y Data Warehousing para desarrollar soluciones orientadas al análisis y procesamiento de datos.
+📚 Actualmente estoy fortaleciendo mis conocimientos en Ingeniería de Datos, Python, ETL y modelado de Data Warehouse.
 
 ---
 
