@@ -1,16 +1,37 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Kevin Humberto Del Cid Morales
 
-<!--
-**KevinDelCid211/KevinDelCid211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 **Administrador de Bases de Datos (DBA)** con experiencia en SQL Server, MySQL y DB2.
 
-Here are some ideas to get you started:
+📚 Actualmente estoy fortaleciendo mis conocimientos en **Ingeniería de Datos**, Python, ETL y Data Warehousing para desarrollar soluciones orientadas al análisis y procesamiento de datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías y herramientas
+
+💾 Bases de datos
+- SQL Server
+- MySQL
+- IBM DB2
+
+🐍 Programación
+- Python
+- SQL
+
+⚙️ Procesos de datos
+- ETL
+- Pentaho Data Integration (PDI)
+
+## 🎯 Objetivo profesional
+
+Busco continuar desarrollándome como **Ingeniero de Datos**, aplicando mi experiencia en administración de bases de datos para diseñar procesos ETL, optimizar consultas y construir soluciones de datos escalables.
+
+---
+
+## 📫 Contacto
+
+📧 Correo: kehudemo@gmail.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/TU-USUARIO
+
+🌎 Guatemala
